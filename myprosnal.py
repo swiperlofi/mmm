@@ -66,8 +66,8 @@ from playwright.async_api import async_playwright, Page, BrowserContext
 # =========================
 # CONFIG (AUTO-FILLED)
 # =========================
-SESSION_ID = "79711393296%3AzEtk3Ihp6gffrm%3A17%3AAYgoKQkpykhkw3N0TaKcN9LS3BzbmS53awoVHaZs7Q"
-DM_URL = "https://www.instagram.com/direct/t/889402953722258/"
+SESSION_ID = "79873486751%3AgTuF7XV4Xd84Iy%3A4%3AAYjRzSGL8YhmTTa4xB7En7iMzzD_qWUEO3ZEnGg0BA"
+DM_URL = "https://www.instagram.com/direct/t/26449888534598796/"
 MESSAGE = """HATER RANDIPUTRA ☺️ तेरी मां यह से वहां तक की र.ण्डी  -------------------
 🤽🏻९००००००००000000000🔥000000000🔥 तेरी MAA XHODNE वाला सिर्फ °° lof!! °° है KAMJOR GNDMARI MAA KE लड़के 😂  HATER RANDIPUTRA ☺️  गलत ही चुदाई होगे तेरी तो गेलचोद ------/😭/000000000🔥000000000🔥⛄>>§§§§~{HATER RANDIPUTRA ☺️ }तेरी मां यह से वहां तक की र.ण्डी  -------------------🤽🏻९००००००००000000000🔥000000000🔥 तेरी MAA XHODNE वाला सिर्फ °° lof!! °° है KAMJOR GNDMARI MAA KE लड़के 😂  HATER RANDIPUTRA ☺️  गलत ही चुदाई होगे तेरी तो गेलचोद ------/😭/000000000🔥000000000🔥⛄>>§§§§~{HATER RANDIPUTRA ☺️ }तेरी मां यह से वहां तक की र.ण्डी  -------------------🤽🏻९००००००००000000000🔥000000000🔥 तेरी MAA XHODNE वाला सिर्फ °° lof!! °° है KAMJOR GNDMARI MAA KE लड़के 😂  HATER RANDIPUTRA ☺️  गलत ही चुदाई होगे तेरी तो गेलचोद ------/😭/000000000🔥000000000🔥⛄>>§§§§~{HATER RANDIPUTRA ☺️ }तेरी मां यह से वहां तक की र.ण्डी  -------------------🤽🏻९००००००००000000000🔥00000HATER RANDIPUTRA ☺️ तेरी मां यह से वहां तक की र.ण्डी  -------------------
 🤽🏻९००००००००000000000🔥000000000🔥 तेरी MAA XHODNE वाला सिर्फ °° lof!! °° है KAMJOR GNDMARI MAA KE लड़के 😂  HATER RANDIPUTRA ☺️  गलत ही चुदाई होगे तेरी तो गेलचोद ------/😭/000000000🔥000000000🔥⛄>>§§§§~{HATER RANDIPUTRA ☺️ }तेरी मां यह से वहां तक की र.ण्डी  -------------------🤽🏻९००००००००000000000🔥000000000🔥 तेरी MAA XHODNE वाला सिर्फ °° lof!! °° है KAMJOR GNDMARI MAA KE लड़के 😂  HATER RANDIPUTRA ☺️  गलत ही चुदाई होगे तेरी तो गेलचोद ------/😭/000000000🔥000000000🔥⛄>>§§§§~{HATER RANDIPUTRA ☺️ }तेरी मां यह से वहां तक की रण्डी  -------------------🤽🏻९००००००००000000000🔥000000000🔥 तेरी MAA XHODNE वाला सिर्फ °° lof!! °° है KAMJOR GNDMARI MAA KE लड़के 😂  HATER RANDIPUTRA ☺️  गलत ही चुदाई होगे तेरी तो गेलचोद ------/😭/000000000🔥000000000🔥⛄>>§§§§~{HATER RANDIPUTRA ☺️ }तेरी मां यह से वहां तक की र.ण्डी  -------------------🤽🏻९००००००००000000000🔥000000000🔥 तेरी MAA XHODNE वाला सिर्फ °° lof!! °°   -------------------🤽🏻९००००००००000000000🔥000000000🔥 तेरी MAA XHODNE वाला सिर्फ °° lof!! °° है KAMJOR GNDMARI MAA KE लड़के 😂  HATER RANDIPUTRA ☺️  गलत ही चुदाई होगे तेरी तो गेलचोद ------/😭/000000000🔥000000000🔥⛄>>§§§§~{HATER RANDIPUTRA ☺️ }तेरी मां यह से वहां तक की र.ण्डी  -------------------🤽🏻९००००००००000000000🔥000000000🔥 तेरी MAA XHODNE वाला सिर्फ °° lof!! °° है KAMJOR GNDMARI MAA KE लड़के 😂
@@ -81,7 +81,7 @@ MAX_MESSAGES = 0     # 0 = infinite
 # =========================
 BASE_DELAY = 0.07
 BURST = 5
-RECYCLE_AFTER = 120
+RECYCLE_AFTER = 100
 RECYCLE_COOLDOWN = 1.0
 ERROR_BACKOFF = 1.0
 VERIFY_SETTLE_MS = 30
